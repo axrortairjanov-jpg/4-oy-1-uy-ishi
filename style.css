@@ -1,0 +1,117 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+ font-family: sans-serif;
+}
+.conm{
+  margin-left: 500px;
+  margin-top: -430px;
+}
+.continer {
+  margin: 0 auto;
+  width: 1200px;
+  border: solid 2px #4c8ede;
+  width: 400px;
+  height: 430px;
+  border-radius: 15px;
+  margin-left: 50px;
+}
+.wrapper {
+  margin-left: 10px;
+}
+.name {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.qiyin-ish {
+  appearance: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px rgb(99, 99, 180);
+  width: 25px;
+  height: 25px;
+  border-style: solid;
+  border-radius: 50px;
+}
+.qiyin-ish::after {
+  content: " ";
+  background-color: rgba(37, 37, 110, 0.699);
+  display: none;
+  border-radius: 50%;
+  width: 15px;
+  height: 15px;
+}
+.qiyin-ish:checked::after {
+  display: inline-block;
+}
+.nim {
+  appearance: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+
+  border: 2px rgb(197, 63, 255);
+  width: 20px;
+  height: 20px;
+  border-style: solid;
+}
+.nim::after {
+  content: "✔️";
+  display: none;
+  border-radius: 5px;
+  font-size: 15px;
+}
+.nim:checked::after {
+  display: inline-block;
+}
+.lll {
+  border: solid 2px #4c8ede;
+  width: 400px;
+  height: 430px;
+  border-radius: 15px;
+  margin-left: 50px;
+}
+.mmm {
+  margin-left: 30px;
+}
+
+.orama {
+  width: 350px;
+  height: 150px;
+  background-color: #f7d0f754;
+  border-radius: 15px;
+}
+.oramaikki{
+    width: 350px;
+  height: 150px;
+  border-radius: 15px;
+    background-color: rgba(237, 133, 133, 0.236);
+}
+.njk {
+  padding: 10px;
+}
+.gold {
+  background-color: rgba(255, 217, 0, 0.38);
+  border-radius: 15px;
+}
+.color {
+  border: solid 2px gold;
+  border-radius: 10px;
+  height: 60px;
+}
+.mkl {
+  color: rgb(197, 63, 255);
+}
+ins{
+        color: rgb(221, 75, 75);
+}
+.a{
+    color: rgb(197, 63, 255);
+}
+.q{
+    color:  rgb(221, 75, 75);
+}
